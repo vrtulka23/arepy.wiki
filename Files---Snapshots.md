@@ -53,6 +53,7 @@ One can even call multiple properties at once simply by asking for an array of p
 ```python
 masses,coordinates = snap.getProperty([
     'Masses',
+    'Temperature',
     {'name':'Coordinates','ptype':5},
 ])
 ```
