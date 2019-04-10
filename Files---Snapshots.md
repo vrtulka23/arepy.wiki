@@ -1,6 +1,6 @@
 A snapshot object can be created by calling
 
-```
+```python
 include arepy as apy
 
 snap = apy.files.snap('./snapshot/directory/snap_010.hdf5')
@@ -15,7 +15,7 @@ There are two types of properties:
 
 Each property can be called as a dictionary with the following form:
 
-```
+```python
 {'name':'Property','ptype':0, ...other... }
 ```
 
@@ -25,19 +25,19 @@ where ptype stands for the Arepo particle type. If ptype is not given it is defa
 
 It is straightforward to call simple properties from a snapshot. For example
 
-```
+```python
 masses = snap.getProperty('Masses')
 ```
 
 is equal to
 
-```
+```python
 masses = snap.getProperty({'name':'Masses','ptype':0})
 ```
 
 One can even call multiple properties at once simply by asking for an array of properties
 
-```
+```python
 masses,coordinates = snap.getProperty([
     'Masses',
     {'name':'Coordinates','ptype':5},
@@ -48,6 +48,6 @@ masses,coordinates = snap.getProperty([
 
 Complex properties use combinations of simple properties and often require some additional options. For example this query creates a projected image of the gas NumberDensity:
 
-```
+```python
 img = snpa.getProperty({'name':'BoxRegion','box':[xmin,xmax,ymin,ymax,zmin,zmax]})
 ```
