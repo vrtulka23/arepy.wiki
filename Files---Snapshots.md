@@ -6,7 +6,7 @@ include arepy as apy
 snap = apy.files.snap('./snapshot/directory/snap_010.hdf5')
 ```
 
-## Snapshot header
+## Header
 
 Accessing any value from the snapshot header can be done as follows
 ```python
@@ -17,7 +17,7 @@ If snapshots are divided into sub-files one can acces the sub-file values using 
 snap.getHeader('NumPart_ThisFile',fid=3)
 ```
 
-## Snapshot properties
+## Properties
 
 The native `Arepo` snapshots store only the most important properties of the Voronoi cells like: masses, coordinates, internal energy, chemical abundances, ionization rates and fluxes. One can use these out of the box. However, with `Arepy` one can get without any difficult programming also properties that are much more complex.
 
