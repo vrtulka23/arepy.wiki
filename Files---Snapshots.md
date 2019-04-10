@@ -1,4 +1,4 @@
-A snapshot object can be created by calling
+A simple snapshot object can be created by calling
 
 ```python
 include arepy as apy
