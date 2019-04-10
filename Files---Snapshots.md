@@ -59,8 +59,15 @@ masses,coordinates = snap.getProperty([
 
 ### Complex properties
 
-Complex properties use combinations of simple properties and often require some additional options. For example this query creates a projected image of the gas NumberDensity:
+Complex properties use combinations of simple properties and often require some additional options. For example this query selects indexes of particles within the box region of a unit size:
 
 ```python
-img = snpa.getProperty({'name':'BoxRegion','box':[xmin,xmax,ymin,ymax,zmin,zmax]})
+xmin,xmax,ymin,ymax,zmin,zmax = 0,1,0,1,0,1
+ids = snpa.getProperty({'name':'BoxRegion','box':[xmin,xmax,ymin,ymax,zmin,zmax]})
+```
+
+Variable `ids` is list of boolean selectors that can be subsequently used to get properties only for specific particles within the corresponding region using a special option `ids`. For example, selecting masses of particles from the above box region could be done as:
+
+```python
+masses = snap.getProperty('Masses',ids=ids)
 ```
