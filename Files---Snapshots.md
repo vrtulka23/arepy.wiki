@@ -6,6 +6,19 @@ include arepy as apy
 snap = apy.files.snap('./snapshot/directory/snap_010.hdf5')
 ```
 
+## Snapshot header
+
+Accessing any value from the snapshot header can be done as follows
+```python
+snap.getHeader('Time')
+```
+If snapshots are divided into sub-files one can acces the sub-file values using a `fid` option
+```python
+snap.getHeader('NumPart_ThisFile',fid=3)
+```
+
+## Snapshot properties
+
 The native `Arepo` snapshots store only the most important properties of the Voronoi cells like: masses, coordinates, internal energy, chemical abundances, ionization rates and fluxes. One can use these out of the box. However, with `Arepy` one can get without any difficult programming also properties that are much more complex.
 
 There are two types of properties:
@@ -21,7 +34,7 @@ Each property can be called as a dictionary with the following form:
 
 where ptype stands for the Arepo particle type. If ptype is not given it is defaultly set to 0 (gas). For convenience, simple gas properties can be also called only by their string names, for example as `'Property'`.
 
-## Simple properties
+### Simple properties
 
 It is straightforward to call simple properties from a snapshot. For example
 
@@ -44,7 +57,7 @@ masses,coordinates = snap.getProperty([
 ])
 ```
 
-## Complex properties
+### Complex properties
 
 Complex properties use combinations of simple properties and often require some additional options. For example this query creates a projected image of the gas NumberDensity:
 
