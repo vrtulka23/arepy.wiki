@@ -2,14 +2,14 @@ Simulation is nothing less than just a collection of `Arepo` files within a part
 
 | File or directory    | Description                  | Calling function |
 |----------------------|------------------------------|------------------|
-| Config.sh | Configuration file | `sim.getConfig()` |
-| param.txt | Parameter file | `sim.getParam()` |
-| output    | Output directory |  |
-| ics.hdf5  | Initial conditions | |
-| output/snap_000.hdf5 | Snapshot file | `sim.getSnapshot(0)` |
-| output/sink_snap_000 | Sink particle snapshot | `sim.getSink(0)` |
-| output_list | List of output times | `sim.getOutputList()` |
-| source_list | List of sources for SPRAI | `sim.getSources()` |
+| ./Config.sh | Configuration file | `sim.getConfig()` |
+| ./param.txt | Parameter file | `sim.getParam()` |
+| ./ics.hdf5  | Initial conditions | |
+| ./output_list | List of output times | `sim.getOutputList()` |
+| ./source_list | List of sources for SPRAI | `sim.getSources()` |
+| ./output    | Output directory |  |
+| ./output/snap_000.hdf5 | Snapshot file | `sim.getSnapshot(0)` |
+| ./output/sink_snap_000 | Sink particle snapshot | `sim.getSink(0)` |
 
 A simulation object can be created easily:
 ```python
