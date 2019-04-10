@@ -17,7 +17,7 @@ import arepy as apy
 
 sim = apy.files.simulation('./simulation/directory')
 ```
-Each of the simulation files can be called as described in the above table.
+Each of the simulation files can be called as described in the above table. For example, getting masses of all particles in the zeroth snapshot can be done as:
 ```python
 snap = sim.getSnapshot(0)
 mass = snap.getProperty('Masses')
