@@ -8,7 +8,7 @@ There are two types of properties:
 Each property can be called as a dictionary with the following form:
 
 ```
-{'name':'Property','ptype':0,... special options}
+{'name':'Property','ptype':0, ...other... }
 ```
 
 where ptype stands for the Arepo particle type. If ptype is not given it is defaultly set to 0 (gas). For convenience, simple gas properties can be also called only by their string names, for example as `'Property'`.
