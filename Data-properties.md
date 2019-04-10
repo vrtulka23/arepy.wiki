@@ -2,8 +2,8 @@ The native `Arepo` snapshots store only the most important properties of the Vor
 
 There are two types of properties:
 
-* simple properties that can be calculated directly are defined in files/snapSimple.py
-* complex properties, that are composed using simple properties are defined in files/snapComplex.py
+* Simple properties that can be calculated directly are defined in `files/snapSimple.py`. 
+* Complex properties, that are composed using simple properties are defined in `files/snapComplex.py`
 
 Each property can be called as a dictionary with the following form:
 
@@ -11,8 +11,9 @@ Each property can be called as a dictionary with the following form:
 {'name':'Property','ptype':0,... special options}
 ```
 
-where ptype stands for the Arepo particle type. If ptype is not given it is defaultly set to 0 (gas). For convenience, simple gas properties can be also called by their string names 'Property'.
-Simple properties
+where ptype stands for the Arepo particle type. If ptype is not given it is defaultly set to 0 (gas). For convenience, simple gas properties can be also called only by their string names, for example as `'Property'`.
+
+## Simple properties
 
 It is straightforward to call simple properties from a snapshot. For example
 
@@ -32,7 +33,7 @@ One can even call multiple properties at once simply by asking for an array of p
 masses,coordinates = snap.getProperty(['Masses',{'name':'Coordinates','ptype':5}])
 ```
 
-Complex properties
+## Complex properties
 
 Complex properties use combinations of simple properties and often require some additional options. For example this query creates a projected image of the gas NumberDensity:
 
