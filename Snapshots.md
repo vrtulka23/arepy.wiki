@@ -1,3 +1,11 @@
+A snapshot object can be created by calling
+
+```
+include arepy as apy
+
+snap = apy.files.snap('./snapshot/directory/snap_010.hdf5')
+```
+
 The native `Arepo` snapshots store only the most important properties of the Voronoi cells like: masses, coordinates, internal energy, chemical abundances, ionization rates and fluxes. One can use these out of the box. However, with `Arepy` one can get without any difficult programming also properties that are much more complex.
 
 There are two types of properties:
