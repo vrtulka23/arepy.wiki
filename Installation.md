@@ -9,6 +9,8 @@ Then, one needs to run the the installation shell script saved in the main direc
 sh install.sh
 ```
 This will create a `.arepy` directory in the `$HOME` location of the current user. This directory includes the following files:
+
+| file      | description                                          |
 |-----------|------------------------------------------------------|
 | run.sh    | shell script that is being used to control the Arepy |
 | settings  | main settings of the environment and directories     |
