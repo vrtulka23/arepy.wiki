@@ -19,6 +19,7 @@ sim = apy.files.simulation('./simulation/directory')
 ```
 Each of the simulation files can be called as described in the above table.
 ```python
-sim.getSnapshot(0)
+snap = sim.getSnapshot(0)
+mass = snap.getProperty('Masses')
 ```
 
