@@ -64,7 +64,7 @@ Complex properties use combinations of simple properties and often require some 
 
 ```python
 xmin,xmax,ymin,ymax,zmin,zmax = 0,1,0,1,0,1
-ids = snpa.getProperty({'name':'BoxRegion','box':[xmin,xmax,ymin,ymax,zmin,zmax]})
+ids = snap.getProperty({'name':'BoxRegion','box':[xmin,xmax,ymin,ymax,zmin,zmax]})
 ```
 
 Variable `ids` is list of boolean selectors that can be subsequently used to get properties only for specific particles within the corresponding region using a special option `ids`. For example, selecting masses and coordinates of particles from the above box region could be done as:
