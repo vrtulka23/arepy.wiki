@@ -51,7 +51,7 @@ masses = snap.getProperty({'name':'Masses','ptype':0})
 One can even call multiple properties at once simply by asking for an array of properties
 
 ```python
-masses,coordinates = snap.getProperty([
+mass,temp,coord = snap.getProperty([
     'Masses',
     'Temperature',
     {'name':'Coordinates','ptype':5},
