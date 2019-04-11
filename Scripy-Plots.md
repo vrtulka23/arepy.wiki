@@ -3,7 +3,7 @@ A simple plot within the project can be created by typing
 ```bash
 ggr --init-plot example
 ```
-where `example` is the name of the plot collections. This will create a plot within the `plots` folder of the project with a simple structure.
+where `example` is the name of the plot collections. This will create a file `plots/example.py` in the project directory with a default template.
 
 First one needs to load `arepy` and other Python libraries, i.e. `numpy`
 ```python
