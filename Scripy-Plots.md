@@ -45,7 +45,9 @@ The particular plot scripts go into the function `plot()`.
             center = [0.15,0.15,0.15]
             grp.setTransf(size=5e-4,center=center,origin=center)
             grp.setProjection(sp,'NumberDensity',normType='log',norm='ndens',cache=False ,bins=self.opt['bins'])
-
+```
+This particular case uses a build in routines for the projection of the number density, however, it is possible to define also custom parallelized routines. In the below example we create a simple plot generated from the snapshot group indexes.
+```python
             data = grp.foreach(getTest)
             sp.addPlot(data['x'],data['y'])
 
@@ -55,3 +57,4 @@ def getTest(item):
         'x':i,
         'y':i**2
 ```
+Notice that the function `getTest(item)` has to be defined as a local function. This is necessary, because Python can use parallel threads only with functions that are defined locally.
