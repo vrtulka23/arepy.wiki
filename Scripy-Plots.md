@@ -30,7 +30,7 @@ class plotTest(plot):
             ('114', 114, range(300,397) ),
         ])
         nFig = len(self.grps['114'].opt['snaps'])
-        self.setFigure(1,1,nFig,debug=True,show=True,movie=False)
+        self.setFigure(1,2,nFig,debug=True,show=True,movie=False)
         self.opt['bins'] =  300
 ```
 The particular plot scripts go into the function `plot()`.
@@ -50,6 +50,9 @@ The particular plot scripts go into the function `plot()`.
 ```
 This particular case uses a build in routines for the projection of the number density, however, it is possible to define also custom parallelized routines. In the below example we create a simple plot generated from the snapshot group indexes.
 ```python
+            sp = self.fig.getSubplot(0,1,title='Test',   
+                                     xlabel='x',ylabel='$x^2$')
+
             data = grp.foreach(getTest)
             sp.addPlot(data['x'],data['y'])
 
