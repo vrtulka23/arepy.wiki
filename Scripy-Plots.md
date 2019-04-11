@@ -72,3 +72,9 @@ into the terminal. In order to preview already generated plot one uses
 ```bash
 ggr --show example test
 ```
+
+The number of plots within the plot collection is not limited. All can be scripted, generated and shown in the similar way. In case one uses directly the main `plot` class, the above commands will reduce to
+```bash
+ggr --plot example
+ggr --show example
+```
