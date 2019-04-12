@@ -61,6 +61,7 @@ def getTest(item):
     return {
         'x':i,
         'y':i**2
+    }
 ```
 Notice that the function `getTest(item)` has to be defined as a local function. This is necessary, because Python can use parallel threads only with functions that are defined locally.
 
