@@ -9,7 +9,7 @@ class project(apy.scripy.project):
         units = {'length':apy.const.pc*13,'time':apy.const.kyr}
         job = {'nodes':3,'proc':16,'time':'48:00:00','type':'standard'}
 
-        directory = '/home/hd/hd_hd/hd_wd148/wspop3/200_T10'
+        directory = '/home/hd/hd_hd/23d42ll/wspop3/200_T10'
         self.sims['204'] = {
             'name':'T10_RT','setup':'new','type':'radiation',
             'dir': directory, 'units':units, 'job': job,
