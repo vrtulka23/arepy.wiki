@@ -1,6 +1,6 @@
 A simple project can be setup i.e. as follows:
 
-'''python
+```python
 import arepy as apy
 
 class project(apy.scripy.project):
@@ -30,4 +30,4 @@ class project(apy.scripy.project):
             'dir': directory, 'units':units, 'job': job,
             'opt':{'TimeBetSnapshot':1e-2, 'cpySim':103, 'cpySnap':63,'SinkRadiusAU':10},
         }
-'''
+```
