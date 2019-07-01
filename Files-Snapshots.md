@@ -51,12 +51,15 @@ masses = snap.getProperty({'name':'Masses','ptype':0})
 One can even call multiple properties at once simply by asking for an array of properties
 
 ```python
-mass,temp,coord = snap.getProperty([
+data = snap.getProperty([
     'Masses',
     'Temperature',
     {'name':'Coordinates','ptype':5},
 ])
+print(data['Masses'])
 ```
+
+The returned `data` is a dictionary with property names as keys and corresponding results as values.
 
 ### Complex properties
 
@@ -70,5 +73,5 @@ ids = snap.getProperty({'name':'BoxRegion','box':box})
 Variable `ids` is list of boolean selectors that can be subsequently used to get properties only for specific particles within the corresponding region using a special option `ids`. For example, selecting masses and coordinates of particles from the above box region could be done as:
 
 ```python
-masses,coordinates = snap.getProperty(['Masses','Coordinates'],ids=ids)
+data = snap.getProperty(['Masses','Coordinates'],ids=ids)
 ```
