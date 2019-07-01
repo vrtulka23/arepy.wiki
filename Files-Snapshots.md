@@ -1,7 +1,7 @@
 A simple snapshot object can be created by calling
 
 ```python
-include arepy as apy
+import arepy as apy
 
 snap = apy.files.snap('./snapshot/directory/snap_010.hdf5')
 ```
