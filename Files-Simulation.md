@@ -3,7 +3,7 @@ Simulation is nothing less than just a collection of `Arepo` files within a part
 | File or directory    | Description                  | Calling function |
 |----------------------|------------------------------|------------------|
 | ./Config.sh | Configuration file | `sim.getConfig()` |
-| ./param.txt | Parameter file | `sim.getParam()` |
+| ./param.txt | Parameter file | `sim.getParameters()` |
 | ./ics.hdf5  | Initial conditions | |
 | ./output_list | List of output times | `sim.getOutputList()` |
 | ./source_list | List of sources for SPRAI | `sim.getSources()` |
